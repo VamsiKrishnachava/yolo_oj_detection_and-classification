@@ -1,0 +1,10 @@
+path: "./myData" 
+
+train: "images/train"
+val: "images/valid" 
+test: "images/test"
+
+classes:
+0: "person"
+1: "car"
+2: "truck"
